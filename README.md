@@ -1,77 +1,47 @@
-# Uday Sai Portfolio
+# Uday Sai Vankadaru — Developer Portfolio
 
-A responsive personal portfolio for **Vankadaru Uday Sai Satyananda**, a B.Tech Computer Science & Engineering student at Amrita Sai Institute of Science & Technology, Vijayawada.
+A responsive, internship-focused personal website for a third-year B.Tech Computer Science & Engineering student at Amrita Sai Institute of Science & Technology.
 
-The site is a single-page React + Vite portfolio with a dark developer-editorial visual system, accessible navigation, responsive layouts, restrained motion, and verified-only project and credential content.
+## Website
 
-> **Repository status:** Source upload incomplete. The current default branch contains configuration files and `index.html`, but not the `src/` or `public/` folders described below. Restore those files before running or deploying the app. The following describes the intended portfolio.
+The rebuilt portfolio is in [docs/index.html](docs/index.html). It uses standalone HTML and CSS, with no build step or third-party JavaScript dependencies.
 
-## Included
+- Responsive dark interface, keyboard-accessible navigation and reduced-motion support.
+- Featured projects: AgriScanAI, Job Tracker CLI and Hand Gesture VFX.
+- Skills, education, hackathon achievements and course credentials.
+- LinkedIn and GitHub links.
+- Print-friendly one-page résumé layout: select **Print / save resume PDF** and choose Save as PDF in your browser.
 
-- Responsive portfolio layout for desktop, tablet, and mobile
-- Accessible desktop navigation and mobile menu
-- Featured AgriScanAI project area with GitHub link
-- Skills, experience, education, certifications, and contact sections
-- Resume placeholder modal for adding a PDF later
-- Reduced-motion support
-- SVG favicon and robots.txt
-- Standalone Vite, TypeScript, and Tailwind configuration
-
-## Requirements
-
-- Node.js 20 or newer
-- npm 10 or newer, or pnpm 9 or newer
-
-## Run locally (after restoring source files)
+## Run locally
 
 ```bash
 git clone https://github.com/udayvankadaru/Portfolio-UV.git
 cd Portfolio-UV
-npm install
-npm run dev
+python -m http.server 8000 --directory docs
 ```
 
-Then open the local URL printed by Vite.
+Open http://localhost:8000 in your browser.
 
-## Validate and build
+## Publish with GitHub Pages
 
-```bash
-npm run typecheck
-npm run build
-npm run preview
-```
+1. Open [repository Pages settings](https://github.com/udayvankadaru/Portfolio-UV/settings/pages).
+2. Under Build and deployment, select **Deploy from a branch**.
+3. Choose **main** and **/docs**, then save.
+4. After GitHub confirms deployment, open https://udayvankadaru.github.io/Portfolio-UV/.
 
-## Customize
+The URL is the expected GitHub Pages address; deployment has not yet been confirmed.
 
-Most content lives in `src/App.tsx`. Global tokens, layout, responsive rules, and motion live in `src/index.css`.
+## Repository structure
 
-To add a resume:
+- `docs/index.html` — complete standalone portfolio and print résumé.
+- Root Vite and TypeScript configuration — retained from the earlier incomplete React scaffold; not required by the standalone website.
 
-1. Put the PDF in `public/`.
-2. Update the resume placeholder button in `src/App.tsx` to point to the file.
+The original React source was unavailable. This is a replacement static implementation, not a recovery of that missing source.
 
-Before publishing, replace the page metadata in `index.html` with the final production title, description, and social preview image if one is added.
+## Contact
 
-## Project structure
+[GitHub](https://github.com/udayvankadaru) · [LinkedIn](https://www.linkedin.com/in/uday-vankadaru-71a1a3175)
 
-```text
-.
-├── public/
-│   ├── favicon.svg
-│   └── robots.txt
-├── src/
-│   ├── App.tsx
-│   ├── index.css
-│   ├── main.tsx
-│   ├── components/
-│   ├── hooks/
-│   └── lib/
-├── index.html
-├── package.json
-├── tsconfig.json
-└── vite.config.ts
-```
+## Status
 
-## License
-
-Add the license that matches how you want this portfolio code and content to be reused.
+Source committed; live hosting and browser rendering have not yet been independently verified.
