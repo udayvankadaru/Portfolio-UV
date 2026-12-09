@@ -4,6 +4,8 @@ A responsive personal portfolio for **Vankadaru Uday Sai Satyananda**, a B.Tech 
 
 The site is a single-page React + Vite portfolio with a dark developer-editorial visual system, accessible navigation, responsive layouts, restrained motion, and verified-only project and credential content.
 
+> **Repository status:** Source upload incomplete. The current default branch contains configuration files and `index.html`, but not the `src/` or `public/` folders described below. Restore those files before running or deploying the app. The following describes the intended portfolio.
+
 ## Included
 
 - Responsive portfolio layout for desktop, tablet, and mobile
@@ -20,9 +22,11 @@ The site is a single-page React + Vite portfolio with a dark developer-editorial
 - Node.js 20 or newer
 - npm 10 or newer, or pnpm 9 or newer
 
-## Run locally
+## Run locally (after restoring source files)
 
 ```bash
+git clone https://github.com/udayvankadaru/Portfolio-UV.git
+cd Portfolio-UV
 npm install
 npm run dev
 ```
